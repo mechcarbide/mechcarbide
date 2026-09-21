@@ -3,7 +3,7 @@ title: Towanda Metadyne, Inc.
 description: Discover Metadyne Inc., a vertically integrated US manufacturer of
   precision tungsten carbide parts, custom powders, and rods, offering 24-hour
   shipping.
-display_name: Metadyne
+display_name: Towanda Metadyne
 summary: United Stated | Products include carbide buttons, carbide rods, carbide
   powders, carbide inserts for stabilizers, carbide burr blanks, and more.
 type: suppliers
@@ -11,7 +11,7 @@ regions: united-states
 categories:
   - carbide-blanks-and-preforms
 structured_data:
-  website: https://www.tdmfginc.com/
+  website: https://towandametadyne.com/
   email: Unknown
   addressLocality: Towanda
   addressRegion: Pennsylvania
@@ -52,7 +52,7 @@ General wear parts
 
 Tungsten alloys and molybdenum products
 
-## 📌Why Choose Metadyne Inc.?
+## 📌Why Choose Towanda Metadyne?
 
 **Best For**: North American industrial buyers and toolmakers looking for custom carbide powder formulations, fast-shipping wear parts, and sustainable scrap recycling programs.
 
