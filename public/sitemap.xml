@@ -151,7 +151,11 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/acreage-tools-llc/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/alliance-knife-inc/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/amana-tool-corporation/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/american-cutting-edge/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/arno-friedrichs-hartmetall-gmbh-co-kg/</loc>
   </url><url>
@@ -159,13 +163,19 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/basic-carbide-corp/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/baucor/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/betek-gmbh-co-kg/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/bits-bits-company-inc/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/boart-longyear/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/border-city-tools/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/c-m-t-utensili-s-p-a/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/cadence-inc/</loc>
   </url><url>
     <loc>http://localhost:1313/regions/canada/</loc>
   </url><url>
@@ -177,6 +187,8 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/carbide-technologies-inc/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/casmet-supply-ltd/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/castlebar-corporation/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/cei-supply/</loc>
@@ -185,9 +197,21 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/ceratizit-s-a/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/chengdu-fengke/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/chengdu-precision/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/chengdu-xinfengnai/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/chengdu-yibai/</loc>
+  </url><url>
     <loc>http://localhost:1313/regions/china/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/chongqing-pacific-tool/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/cy-carbide/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/daltronx/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/denis-cimaf-inc/</loc>
   </url><url>
@@ -197,7 +221,13 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/dienes-werke-gmbh-co-kg/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/dmc-wear-parts/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/dura-metal-products-corporation/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/durit-hartmetall-gmbh/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/dymet-alloys/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/extramet-ag/</loc>
   </url><url>
@@ -211,6 +241,8 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/federal-carbide-company/</loc>
   </url><url>
+    <loc>http://localhost:1313/regions/finland/</loc>
+  </url><url>
     <loc>http://localhost:1313/categories/forestry-agriculture-and-recycling/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/forrest-manufacturing-company/</loc>
@@ -219,13 +251,23 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/fuji-die-co-ltd/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/ganzhou-achteck-tool/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/general-carbide/</loc>
+  </url><url>
     <loc>http://localhost:1313/categories/general-wear-parts-and-custom-solutions/</loc>
   </url><url>
     <loc>http://localhost:1313/regions/germany/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/great-lakes-industrial-knife-co/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/green-manufacturing-inc/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/gse-technology-b-v/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/guangdong-oruide/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/guangzhou-kenfeng/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/guhdo-gmbh/</loc>
   </url><url>
@@ -257,6 +299,8 @@
   </url><url>
     <loc>http://localhost:1313/regions/japan/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/jiangsu-weixiang-tool/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/kanefusa-corporation/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/kennametal-inc/</loc>
@@ -271,7 +315,11 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/loftness-manufacturing/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/lutz-blades/</loc>
+  </url><url>
     <loc>http://localhost:1313/regions/luxembourg/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/machining-technologies-inc/</loc>
   </url><url>
     <loc>http://localhost:1313/categories/metal-cutting-tools-and-inserts/</loc>
   </url><url>
@@ -301,15 +349,25 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/ridge-carbide-tool/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/robit/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/sanalloy-industry-co-ltd/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/sandvik-coromant/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/sanhe-timburly-cmrd/</loc>
+  </url><url>
     <loc>http://localhost:1313/search/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/shandong-aid/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/shandong-techgong-geotechnical-engineering-equipment-co-ltd/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/shanghai-truer/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/shareate-tools-ltd/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/sichuan-telos/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/sinter-sud-s-p-a/</loc>
   </url><url>
@@ -317,7 +375,13 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/slb/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/sollex-ab/</loc>
+  </url><url>
+    <loc>http://localhost:1313/regions/south-africa/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/southeast-tool/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/southern-carbide-company/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/stark-s-p-a/</loc>
   </url><url>
@@ -349,6 +413,8 @@
   </url><url>
     <loc>http://localhost:1313/regions/united-states/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/varel-energy-solutions/</loc>
+  </url><url>
     <loc>http://localhost:1313/suppliers/vermeer-corporation/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/vista-metals-inc/</loc>
@@ -359,10 +425,20 @@
   </url><url>
     <loc>http://localhost:1313/suppliers/whiteside-machine-company/</loc>
   </url><url>
+    <loc>http://localhost:1313/suppliers/wirtgen-gmbh/</loc>
+  </url><url>
     <loc>http://localhost:1313/categories/woodworking-tools/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/xiamen-gesac/</loc>
   </url><url>
     <loc>http://localhost:1313/suppliers/xtreme-teeth/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/zhejiang-baotong/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/zigong-cemented-carbide/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/zigong-zhongxing/</loc>
+  </url><url>
+    <loc>http://localhost:1313/suppliers/z%C3%BCnd-systemtechnik-ag/</loc>
   </url>
 </urlset>
